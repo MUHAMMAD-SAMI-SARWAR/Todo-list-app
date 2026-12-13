@@ -6,62 +6,63 @@ A sleek, functional, and responsive **To-Do List Application** built with vanill
 
 ## ✨ Features
 
-* **Add & Edit Tasks:** Easily create new tasks or update existing ones without losing context.
-* **Task Persistence:** Uses `localStorage` so your tasks remain saved even after refreshing the browser or closing the tab.
-* **Status Filters:** Filter and view tasks easily based on their current status: **All**, **Active**, or **Completed**.
-* **Dark Mode Toggle:** Smooth transition between Light and Dark themes for a better visual experience.
-* **Live Task Counter:** Real-time tracking of how many tasks are left to complete.
-* **Keyboard Support:** Press `Enter` inside the input box to add tasks quickly.
-* **Prevent Duplicates:** Automatically checks and prevents adding identical tasks.
+- **Add & Edit Tasks:** Easily create new tasks or update existing ones without losing context.
+- **Task Persistence:** Uses `localStorage` so your tasks remain saved even after refreshing the browser.
+- **Status Filters:** Filter and view tasks easily based on their current status: **All**, **Active**, or **Completed**.
+- **Dark Mode Toggle:** Smooth transition between Light and Dark themes for a better visual experience.
+- **Live Task Counter:** Real-time tracking of how many tasks are left to complete.
+- **Duplicate Prevention:** Smart validation prevents users from adding duplicate tasks.
+- **Empty State Handling:** Displays a friendly message and prompt when no tasks are available in a specific filter view.
+- **Responsive Design:** Clean and fully responsive UI built with Tailwind CSS.
 
----
+## 🛠️ Technologies Used
 
-## 🚀 Technologies Used
+- **HTML5** – For structuring the application layout.
+- **Tailwind CSS** – For rapid, modern, and utility-first styling.
+- **Vanilla JavaScript (ES6+)** – For core app logic, DOM manipulation, and state management.
+- **LocalStorage API** – For client-side data persistence.
 
-| Technology | Purpose |
-| :--- | :--- |
-| **HTML5** | Structural layout and semantic markup of the application. |
-| **CSS3** | Custom styling, layout management, and Dark Mode transitions. |
-| **JavaScript (ES6)** | DOM manipulation, task filters, logic, and LocalStorage integration. |
-| **FontAwesome** | Clean and modern vector icons for the UI/UX. |
+## 🚀 Getting Started
 
----
+### Prerequisites
 
-## 📂 Project Structure
+All you need is a modern web browser (Chrome, Firefox, Safari, Edge).
 
-Here is the clean and organized folder structure of the project:
+### Installation
 
-```text
-TODO LIST FOLDER/
-├── index.html      # Application structure & layout
-├── script.js       # App logic, event listeners & localStorage
-└── style.css       # Styling, animations & Dark Mode themes
-📸 Screenshots
-💡 Tip: Once you upload your project to GitHub, take a screenshot, upload it to your repo, and replace the placeholder link below to show off your UI!
+1. Clone the repository:
 
-![App Screenshot](your-screenshot-link-here.png)
+   ```bash
+   git clone https://github.com/MUHAMMAD-SAMI-SARWAR/Todo-list-app.git
+   ```
 
-🛠️ How to Run This Project Locally
-Clone the repository:
+2. Navigate to the project directory:
 
-Bash
-git clone [https://github.com/MUHAMMAD-SAMI-SARWAR/task-manager-js.git](https://github.com/MUHAMMAD-SAMI-SARWAR/task-manager-js.git)
-Navigate to the project folder:
+   ```bash
+   cd Todo-list-app
+   ```
 
-Bash
-cd task-manager-js
-Open the App:
-Simply double-click the index.html file to open it in any modern web browser.
+3. Open `index.html` directly in your browser, or use a local development server extension like **Live Server** in VS Code.
 
-💡 Future Improvements
-[ ] Drag and drop task reordering.
+## 📖 How to Use
 
-[ ] Task categories/tags (e.g., Work, Personal, Shopping).
+1. Type your task in the input field.
+2. Press **Enter** or click the add button to save the task.
+3. Click the checkbox to mark a task as completed (text will strike through).
+4. Use the **Edit** button to modify an existing task.
+5. Use the **Delete** button to permanently remove a task.
+6. Use the filters (**All / Active / Completed**) to sort your tasks.
+7. Toggle the moon/sun icon to switch between Dark and Light modes.
 
-[ ] Due dates and reminder notifications.
+## 🔮 Future Improvements
 
-👨‍💻 Developed By
-Muhammad Sami Sarwar Frontend Developer / Enthusiast
+- Add due dates and task priorities.
+- Implement task categories (Work, Personal, Shopping).
+- Drag-and-drop feature to reorder tasks manually.
 
-Let's connect on:
-Linkedin: https://www.linkedin.com/in/sami-sarwar-185792336
+## 👤 Author
+
+**Muhammad Sami Sarwar**
+
+- GitHub: https://github.com/MUHAMMAD-SAMI-SARWAR
+- LinkedIn: https://www.linkedin.com/in/sami-sarwar-185792336
